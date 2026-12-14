@@ -955,3 +955,29 @@ a {
     gap: 14px;
   }
 }
+
+
+/* FIX DE NAVEGACIÓN MÓVIL EN LA PORTADA */
+@media (max-width: 600px) {
+  body.home-page .site-header {
+    position: sticky;
+    z-index: 1000;
+    isolation: isolate;
+  }
+
+  body.home-page .menu-toggle {
+    position: relative;
+    z-index: 1002;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  body.home-page .main-nav.open {
+    display: flex !important;
+    position: absolute;
+    z-index: 1001;
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
