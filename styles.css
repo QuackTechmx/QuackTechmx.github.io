@@ -981,3 +981,58 @@ a {
     pointer-events: auto;
   }
 }
+
+
+/* PORTADA MÓVIL: título, logotipo y descripción en orden vertical */
+@media (max-width: 600px) {
+  body.home-page .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  body.home-page .hero-copy {
+    display: contents;
+  }
+
+  body.home-page .hero .eyebrow {
+    order: 1;
+    width: 100%;
+  }
+
+  body.home-page .hero h1 {
+    order: 2;
+    width: 100%;
+  }
+
+  body.home-page .hero-logo-art {
+    order: 3;
+    width: 100%;
+    height: 255px;
+    margin: 8px 0 14px;
+    flex: 0 0 auto;
+  }
+
+  body.home-page .hero-logo-art img {
+    width: min(78%, 270px);
+    max-height: 245px;
+  }
+
+  body.home-page .hero-description {
+    order: 4;
+    width: 100%;
+    max-width: 520px;
+    margin: 8px 0 25px;
+  }
+
+  body.home-page .hero-actions {
+    order: 5;
+    width: 100%;
+  }
+
+  body.home-page .hero-note {
+    order: 6;
+    width: 100%;
+    margin-top: 38px;
+  }
+}
