@@ -85,11 +85,34 @@ const yearElement = document.getElementById("year");
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
-menuToggle.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(open));
-});
-nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  menuToggle.setAttribute("aria-expanded", "false");
-}));
+
+if (menuToggle && nav) {
+  const closeMenu = () => {
+    nav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    if (window.matchMedia("(max-width: 600px)").matches) {
+      nav.style.display = "none";
+    } else {
+      nav.style.removeProperty("display");
+    }
+  };
+
+  menuToggle.addEventListener("click", () => {
+    const open = menuToggle.getAttribute("aria-expanded") !== "true";
+    nav.classList.toggle("open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    if (window.matchMedia("(max-width: 600px)").matches) {
+      nav.style.display = open ? "flex" : "none";
+    }
+  });
+
+  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+
+  window.addEventListener("resize", () => {
+    if (!window.matchMedia("(max-width: 600px)").matches) {
+      nav.style.removeProperty("display");
+      nav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+}
