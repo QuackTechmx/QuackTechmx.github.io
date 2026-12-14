@@ -30,7 +30,9 @@
         description:"BlueYog integra herramientas digitales para mejorar la experiencia de los clientes y apoyar la operación del negocio. La aplicación de clientes reúne en un mismo espacio sus funciones de cashback, beneficios y consulta de sucursales.",
         galleryEyebrow:"EXPLORA LA APLICACIÓN",
         galleryTitle:'Sus principales<br><span class="muted-heading">secciones.</span>',
-        factType:"Aplicación móvil"
+        factType:"Aplicación móvil",
+        status:"DESARROLLADO Y PUBLICADO EN GOOGLE PLAY",
+        playStoreCta:"Ver en Google Play"
       },
       en: {
         eyebrow:"MOBILE APP · DIGITAL ECOSYSTEM",
@@ -38,7 +40,9 @@
         description:"BlueYog brings together digital tools designed to improve the customer experience and support business operations. The customer app combines cashback, benefits, and branch information in one place.",
         galleryEyebrow:"EXPLORE THE APP",
         galleryTitle:'Its main<br><span class="muted-heading">sections.</span>',
-        factType:"Mobile application"
+        factType:"Mobile application",
+        status:"DEVELOPED AND PUBLISHED ON GOOGLE PLAY",
+        playStoreCta:"View on Google Play"
       },
       features: {
         es:[["Menú principal","El punto de entrada a las funciones principales de BlueYog."],["Cashback","Consulta de la sección de cashback y recompensas disponibles."],["Beneficios","Espacio dedicado a los beneficios y promociones para clientes."],["Sucursales","Consulta de las sucursales disponibles."]],
@@ -50,7 +54,7 @@
         eyebrow:"APLICACIÓN DE PRODUCTIVIDAD · COSTEO",
         headline:'Tus ideas tienen un costo.<br><span class="gradient-text">Kosto te ayuda a calcularlo.</span>',
         description:"Kosto es una aplicación para calcular costos de compra y venta en proyectos de emprendimiento de alimentos, tejido, impresión 3D, sublimación y otros proyectos creativos. Permite organizar productos e insumos, calcular costos y preparar documentos PDF.",
-        status:"PRODUCTO EN EVOLUCIÓN",
+        status:"DESARROLLADO Y EN FASE DE PRUEBAS BETA PREVIA A SU PUBLICACIÓN",
         galleryEyebrow:"EXPLORA KOSTO",
         galleryTitle:'Conoce sus principales<br><span class="muted-heading">herramientas.</span>',
         galleryText:"Una mirada a las funciones principales de Kosto.",
@@ -60,7 +64,7 @@
         eyebrow:"PRODUCTIVITY APP · COSTING",
         headline:'Every idea has a cost.<br><span class="gradient-text">Kosto helps you calculate it.</span>',
         description:"Kosto is an app for calculating costs and pricing for food businesses, knitting, 3D printing, sublimation, and other creative projects. It helps organize products and supplies, calculate costs, and generate PDF documents.",
-        status:"PRODUCT IN DEVELOPMENT",
+        status:"DEVELOPED AND CURRENTLY IN BETA TESTING BEFORE RELEASE",
         galleryEyebrow:"EXPLORE KOSTO",
         galleryTitle:'Explore its main<br><span class="muted-heading">tools.</span>',
         galleryText:"A look at Kosto’s main features.",
@@ -76,7 +80,7 @@
         eyebrow:"EXPERIENCIA DIGITAL · EXPLORACIÓN Y GAMIFICACIÓN",
         headline:'Explorar también<br><span class="gradient-text">puede convertirse en una aventura.</span>',
         description:"Pasaporte Méx-tizo es una experiencia digital que combina exploración, colección, personalización y comunidad. La aplicación invita a descubrir, registrar visitas, desarrollar una mascota y compartir con otros usuarios.",
-        status:"EN DESARROLLO",
+        status:"DESARROLLADO E IMPLEMENTADO PARA USO INTERNO DEL CLIENTE",
         galleryEyebrow:"CONOCE LA EXPERIENCIA",
         galleryTitle:'Una aventura que toma forma<br><span class="muted-heading">en cada pantalla.</span>',
         galleryText:"Explora las funciones que convierten Pasaporte Méx-tizo en una experiencia interactiva.",
@@ -86,7 +90,7 @@
         eyebrow:"DIGITAL EXPERIENCE · EXPLORATION & GAMIFICATION",
         headline:'Exploration can become<br><span class="gradient-text">an adventure of its own.</span>',
         description:"Pasaporte Méx-tizo is a digital experience combining exploration, collecting, personalization, and community. The app invites users to discover, record visits, grow a companion, and interact with others.",
-        status:"IN DEVELOPMENT",
+        status:"DEVELOPED AND DEPLOYED FOR THE CLIENT’S INTERNAL USE",
         galleryEyebrow:"EXPLORE THE EXPERIENCE",
         galleryTitle:'An adventure taking shape<br><span class="muted-heading">on every screen.</span>',
         galleryText:"Discover the features that make Pasaporte Méx-tizo an interactive experience.",
