@@ -31,7 +31,12 @@ const translations = {
     footerLine:"Pensamiento claro. Desarrollo con propósito.",
     blueAdminTitle:"BlueYog Administración",
     blueAdminMeta:"PLATAFORMA DE VENTA Y ADMINISTRACIÓN",
-    blueAdminDescription:"Plataforma que permite vender productos a los clientes y administrar las ventas, empleados, precios y promociones de todas las sucursales desde un mismo sistema."
+    blueAdminDescription:"Plataforma que permite vender productos a los clientes y administrar las ventas, empleados, precios y promociones de todas las sucursales desde un mismo sistema.",
+    blueAdminMeta:"PLATAFORMA DE VENTA Y ADMINISTRACIÓN",
+    blueAdminInquiry:"Consultar proyecto",
+    blueMeta:"APLICACIÓN MÓVIL · PLATAFORMA OPERATIVA",
+    kostoMeta:"APLICACIÓN MÓVIL · COSTEO Y PRODUCTIVIDAD",
+    passportMeta:"EXPERIENCIA DIGITAL · GAMIFICACIÓN"
   },
   en: {
     navAbout:"About",navWork:"Work",navServices:"Services",navContact:"Contact",
@@ -65,22 +70,31 @@ const translations = {
     footerLine:"Clear thinking. Purposeful development.",
     blueAdminTitle:"BlueYog Administration",
     blueAdminMeta:"SALES AND MANAGEMENT PLATFORM",
-    blueAdminDescription:"A platform that allows staff to sell products to customers and manage sales, employees, prices, and promotions across all branches from one system."
+    blueAdminDescription:"A platform that allows staff to sell products to customers and manage sales, employees, prices, and promotions across all branches from one system.",
+    blueAdminMeta:"SALES AND MANAGEMENT PLATFORM",
+    blueAdminInquiry:"View project",
+    blueMeta:"MOBILE APP · OPERATIONS PLATFORM",
+    kostoMeta:"MOBILE APP · COSTING AND PRODUCTIVITY",
+    passportMeta:"DIGITAL EXPERIENCE · GAMIFICATION"
   }
 };
-let currentLanguage = "es";
+let currentLanguage = localStorage.getItem("quacktech-language") || "es";
 const languageButton = document.querySelector(".language-toggle");
 function setLanguage(language) {
   currentLanguage = language;
+  localStorage.setItem("quacktech-language", language);
   document.documentElement.lang = language;
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.dataset.i18n;
     if (translations[language][key]) el.innerHTML = translations[language][key];
   });
-  languageButton.textContent = language === "es" ? "EN" : "ES";
-  languageButton.setAttribute("aria-label", language === "es" ? "Switch to English" : "Cambiar a español");
+  if (languageButton) {
+    languageButton.textContent = language === "es" ? "EN" : "ES";
+    languageButton.setAttribute("aria-label", language === "es" ? "Switch to English" : "Cambiar a español");
+  }
 }
-languageButton.addEventListener("click", () => setLanguage(currentLanguage === "es" ? "en" : "es"));
+if (languageButton) languageButton.addEventListener("click", () => setLanguage(currentLanguage === "es" ? "en" : "es"));
+setLanguage(currentLanguage);
 const yearElement = document.getElementById("year");
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 const menuToggle = document.querySelector(".menu-toggle");
