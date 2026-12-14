@@ -75,22 +75,36 @@
       es: {
         eyebrow:"EXPERIENCIA DIGITAL · EXPLORACIÓN Y GAMIFICACIÓN",
         headline:'Explorar también<br><span class="gradient-text">puede convertirse en una aventura.</span>',
-        description:"Pasaporte Méx-tizo es un proyecto de experiencia digital que combina exploración, colección de sellos y elementos interactivos. Su propuesta busca convertir el descubrimiento en una experiencia participativa y memorable.",
+        description:"Pasaporte Méx-tizo es una experiencia digital que combina exploración, colección, personalización y comunidad. La aplicación invita a descubrir, registrar visitas, desarrollar una mascota y compartir con otros usuarios.",
         status:"EN DESARROLLO",
-        previewEyebrow:"VISIÓN DEL PRODUCTO",
-        previewTitle:'Una experiencia diseñada<br><span class="muted-heading">para explorar y descubrir.</span>',
-        previewText:"La galería visual de este proyecto se incorporará cuando estén listas las capturas oficiales.",
+        galleryEyebrow:"CONOCE LA EXPERIENCIA",
+        galleryTitle:'Una aventura que toma forma<br><span class="muted-heading">en cada pantalla.</span>',
+        galleryText:"Explora las funciones que convierten Pasaporte Méx-tizo en una experiencia interactiva.",
         factType:"Experiencia digital"
       },
       en: {
         eyebrow:"DIGITAL EXPERIENCE · EXPLORATION & GAMIFICATION",
         headline:'Exploration can become<br><span class="gradient-text">an adventure of its own.</span>',
-        description:"Pasaporte Méx-tizo is a digital experience project combining exploration, collectible stamps, and interactive elements. Its goal is to make discovery participatory and memorable.",
+        description:"Pasaporte Méx-tizo is a digital experience combining exploration, collecting, personalization, and community. The app invites users to discover, record visits, grow a companion, and interact with others.",
         status:"IN DEVELOPMENT",
-        previewEyebrow:"PRODUCT VISION",
-        previewTitle:'An experience designed<br><span class="muted-heading">for exploration and discovery.</span>',
-        previewText:"A visual gallery will be added once the official screenshots are ready.",
+        galleryEyebrow:"EXPLORE THE EXPERIENCE",
+        galleryTitle:'An adventure taking shape<br><span class="muted-heading">on every screen.</span>',
+        galleryText:"Discover the features that make Pasaporte Méx-tizo an interactive experience.",
         factType:"Digital experience"
+      },
+      features: {
+        es:[
+          ["Menú principal","Un punto de partida para acceder a las distintas experiencias de la aplicación."],
+          ["Visitas y mascota evolutiva","Cada visita registrada impulsa la evolución de la mascota y refleja el progreso del usuario."],
+          ["Perfil personalizable","Cada usuario puede personalizar su perfil para darle identidad propia dentro de la comunidad."],
+          ["Comunidad y comentarios","Un espacio para compartir opiniones e interactuar con otros usuarios."]
+        ],
+        en:[
+          ["Main menu","A starting point for accessing the app’s different experiences."],
+          ["Visits and evolving companion","Every recorded visit helps the companion evolve and reflects the user’s progress."],
+          ["Customizable profile","Users can personalize their profiles and create their own identity within the community."],
+          ["Community and comments","A space to share thoughts and interact with other users."]
+        ]
       }
     }
   };
