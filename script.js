@@ -81,7 +81,8 @@ function setLanguage(language) {
   languageButton.setAttribute("aria-label", language === "es" ? "Switch to English" : "Cambiar a español");
 }
 languageButton.addEventListener("click", () => setLanguage(currentLanguage === "es" ? "en" : "es"));
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 menuToggle.addEventListener("click", () => {
